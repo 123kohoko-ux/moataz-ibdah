@@ -1,0 +1,6 @@
+{
+  "name": "سجلات الحالات النفسية",
+  "description": "تطبيق عيادي ذكي لتوليد وتفكيك ملفات الحالات النفسية وحوارتها الصوتية المفرغة لضحايا العلاقات ومتلاعبوها باستخدام ذكاء Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
